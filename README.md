@@ -47,26 +47,4 @@ Open `config.js` to customize:
      create policy "Public insert only" on public.signups
        for insert with check (true);
      ```
-  3. Paste your URL & Anon Key into `config.js` and set `DATABASE_PROVIDER: 'supabase'`.
 
----
-
-## 🚀 Launching on GitHub Pages
-
-1. Go to [github.com/new](https://github.com/new) and create a repository (e.g. `minimal-signup`).
-2. Upload all files from this folder (`index.html`, `admin.html`, `style.css`, `app.js`, `admin.js`, `db.js`, `config.js`).
-3. In repository **Settings** → **Pages**, set branch to `main` and root `/`, then save.
-4. Your site will be live at:
-   - **Public Page**: `https://<your-username>.github.io/<repo-name>/`
-   - **Admin Portal**: `https://<your-username>.github.io/<repo-name>/admin.html`
-
----
-
-## 🧪 Testing Locally
-
-```powershell
-cd C:\Users\venug\.gemini\antigravity\scratch\minimal-signup-pages
-python -m http.server 8000
-```
-- Open `http://localhost:8000` for the public page.
-- Open `http://localhost:8000/admin.html` for the admin portal (PIN: `admin123`).
